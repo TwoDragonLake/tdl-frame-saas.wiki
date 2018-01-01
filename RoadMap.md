@@ -1,0 +1,11 @@
+## V0.5.0
+- [ ] **project integration**
+  - [ ] integration [tdl-web-vue](https://github.com/TwoDragonLake/tdl-web-vue)
+  - [ ] integration [tdl-privilege](https://github.com/TwoDragonLake/tdl-privilege)
+  - [ ] integration [tdl-message](https://github.com/TwoDragonLake/tdl-message)
+  - [ ] integration [tdl-seckill](https://github.com/TwoDragonLake/tdl-seckill)
+  - [ ] integration [tdl-mvc](https://github.com/TwoDragonLake/tdl-mvc)
+  - [ ] integration [tdl-job](https://github.com/TwoDragonLake/tdl-job)
+- [ ] **Automatic deployment**
+  - [ ] Build the automatic deployment script
+  - [ ] init project on centos7
